@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Equila Food - premium food ordering, delivery, catering and bulk orders." />
+  <title>Equila Food | Premium Food Delivery</title>
+  <link rel="icon" href="assets/equila-food-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="loader" id="loader"><img src="assets/equila-food-logo.png" alt="Equila Food logo"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">
+      <img src="assets/equila-food-logo.png" alt="Equila Food logo" />
+      <div><strong>EQUILA FOOD</strong><span>Luxury taste, delivered</span></div>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#offers">Offers</a><a href="#catering">Catering</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn">Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <img class="hero-logo" src="assets/equila-food-logo.png" alt="Equila Food luxury logo" />
+        <p class="eyebrow">PREMIUM FOOD DELIVERY</p>
+        <h1>Royal taste, fresh ingredients, fast delivery.</h1>
+        <p>Order restaurant-style meals, family combos, party packs and catering from Equila Food.</p>
+        <div class="search-bar">
+          <input id="searchInput" type="search" placeholder="Search pizza, burger, biryani, thali..." />
+          <button id="searchBtn">Search</button>
+        </div>
+        <div class="hero-actions"><a class="btn gold" href="#menu">Order Now</a><a class="btn outline" href="#about">Explore Brand</a></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <article><b>100%</b><span>Freshly Prepared</span></article>
+      <article><b>30 min</b><span>Average Delivery</span></article>
+      <article><b>4.8★</b><span>Customer Rating</span></article>
+      <article><b>7 Days</b><span>Open Every Week</span></article>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="section-head"><div><span>OUR MENU</span><h2>Popular dishes</h2></div><select id="sortSelect"><option value="default">Sort by</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="rating">Top Rated</option></select></div>
+      <div class="categories" id="categories">
+        <button class="active" data-category="all">All</button><button data-category="pizza">Pizza</button><button data-category="burger">Burger</button><button data-category="indian">Indian</button><button data-category="biryani">Biryani</button><button data-category="dessert">Dessert</button>
+      </div>
+      <div class="food-grid" id="foodGrid"></div>
+      <p class="empty" id="emptyState">No matching item found.</p>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-image"><img src="assets/equila-food-logo.png" alt="Equila Food logo"></div>
+      <div class="about-copy"><span>ABOUT EQUILA FOOD</span><h2>A luxury food brand by Equila Solutions Private Limited.</h2><p>Equila Food is built around quality, hygiene, elegant presentation and dependable service. From everyday meals to celebrations, our aim is to deliver a premium experience in every order.</p><div class="checks"><p>✓ Hygienic kitchen standards</p><p>✓ Premium packaging</p><p>✓ Bulk and corporate orders</p><p>✓ WhatsApp order support</p></div></div>
+    </section>
+
+    <section class="offer" id="offers">
+      <div><span>FIRST ORDER OFFER</span><h2>Get 25% off</h2><p>Use coupon code <strong>EQUILA25</strong> on your first order.</p><a class="btn gold" href="#menu">Claim Offer</a></div>
+    </section>
+
+    <section class="section catering" id="catering">
+      <div class="section-head"><div><span>EVENTS & BULK ORDERS</span><h2>Catering for every occasion</h2></div></div>
+      <div class="service-grid"><article><div>🎉</div><h3>Birthday & Family Events</h3><p>Custom menus, snacks, desserts and complete meal packages.</p></article><article><div>🏢</div><h3>Corporate Orders</h3><p>Office lunches, team meals and regular subscription plans.</p></article><article><div>🍱</div><h3>Bulk Meal Boxes</h3><p>Freshly packed meal boxes for schools, offices and events.</p></article></div>
+    </section>
+
+    <section class="reviews section"><div class="section-head"><div><span>CUSTOMER LOVE</span><h2>What people say</h2></div></div><div class="review-grid"><blockquote>“Premium packaging and delicious food. The thali was excellent.”<cite>— Rahul</cite></blockquote><blockquote>“Fast delivery and very fresh pizza. Great experience.”<cite>— Simran</cite></blockquote><blockquote>“We ordered bulk meal boxes for our office and everything was well managed.”<cite>— Ankit</cite></blockquote></div></section>
+
+    <section class="contact" id="contact"><div><span>ORDER & ENQUIRIES</span><h2>Ready to order from Equila Food?</h2><p>For regular orders, catering and bulk enquiries, contact our team on WhatsApp.</p></div><a class="btn gold" href="https://wa.me/917417914416" target="_blank" rel="noopener">WhatsApp Us</a></section>
+  </main>
+
+  <aside class="cart-panel" id="cartPanel"><div class="cart-head"><h2>Your Cart</h2><button id="closeCart">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-bottom"><div><span>Total</span><strong id="cartTotal">₹0</strong></div><button id="checkoutBtn">Checkout on WhatsApp</button></div></aside><div class="overlay" id="overlay"></div>
+
+  <footer><div class="footer-brand"><img src="assets/equila-food-logo.png" alt="Equila Food"><div><h3>EQUILA FOOD</h3><p>Premium food, catering and delivery.</p></div></div><div><h4>Quick Links</h4><a href="#menu">Menu</a><a href="#offers">Offers</a><a href="#catering">Catering</a></div><div><h4>Contact</h4><p>+91 74179 14416</p><p>Ghaziabad, Uttar Pradesh</p></div><small>© 2026 Equila Food. All rights reserved.</small></footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
